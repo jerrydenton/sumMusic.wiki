@@ -1,4 +1,4 @@
-### Demo and Instructional Video
+## Demo and Instructional Video
 
 [![View demo on YouTube](https://img.youtube.com/vi/deIFiuCq1b8/0.jpg)](https://www.youtube.com/watch?v=deIFiuCq1b8)
 
@@ -16,6 +16,15 @@ This is the best choice for single scene games or simple mobile games. Just copy
 
 ### Advanced prefabs notes
 This option works best if you will have multiple scenes and/or an options menu. Copy the 'sumMusicController' prefab into the **root** of your introduction scene's hierarchy. Next, copy the 'sumMusicMenuButton' prefab into the **Canvas** containing your menu's UI. You can reuse the button in multiple scenes if needed. Note that choosing to use more than one SumMusic button per scene will require customization on your part.
+
+## SumMusic Component
+The following options are available for the 'sumMusic' component on each prefab
+- *Start On* : Determine default state [bool, def: true]
+- *Save Settings* : Save state to PlayerPrefs [bool, def: true]
+- *Keep Alive* : Keeps game object alive between scenes [bool, def: varies]
+- *Music On Sprite* : Sprite to display when music is on (Additional sprites included in 'Icons' folder)
+- *Music Off Sprite* : Sprite to display when music is off (Additional sprites included in 'Icons' folder)
+- *Image* : Just a link. No need to change this one.
 
 **Check 'SampleScene' for usage examples**
 
