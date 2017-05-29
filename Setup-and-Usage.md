@@ -1,3 +1,8 @@
+### Demo and Instructional Video
+
+[![View demo on YouTube](https://img.youtube.com/vi/deIFiuCq1b8/0.jpg)](https://www.youtube.com/watch?v=deIFiuCq1b8)
+
+
 ## USAGE
 - Import sumMusic into your Unity project
 - Create a Canvas if there is not one in your scene already. [Create > UI > Canvas] in Hierarchy
