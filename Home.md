@@ -1,4 +1,4 @@
-Welcome to the _sumMusic_ wiki!
+Welcome to the _sumMusic_ wiki! Please select your topic on the sidebar.
 
 ## What is sumMusic?
 
